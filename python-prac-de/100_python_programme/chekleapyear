@@ -1,0 +1,7 @@
+year = int(input("Enter a Year : "))
+if(year%400==0)and(year%100==0):
+    print(year,"Givn Year is leap year")
+elif(year%4==0)and(year%100!=0):
+    print(year,"Givn Year is leap year")
+else:
+    print(year,"Givn Year is None leap year")

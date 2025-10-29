@@ -1,0 +1,17 @@
+#usig 3rd variable
+x= 10
+y=20
+temp=x
+print("print the value of Temp", temp)
+
+x=y
+print("print the value of X : ",x)
+y=temp
+print("print the value of Y :", y)
+
+#without using third variable 
+x1= 100
+y1= 200
+x1,y1 = y1,x1
+print("after swapping the value is X: ",x1)
+print("after the swapping value is Y: ",y1)

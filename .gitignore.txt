@@ -1,0 +1,32 @@
+# Ignore Python cache and temp files
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+*.zip
+*.tar.gz
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Ignore Virtual Environment
+venv/
+.env
+*.egg-info/
+build/
+dist/
+
+# ✅ Keep CSV files for your project
+!*.csv
+
+# ✅ Keep all SQL scripts
+!*.sql
+
+# ✅ Keep all Python/PySpark code
+!*.py

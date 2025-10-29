@@ -1,0 +1,5 @@
+#Area_of_Triangle = (1/2)*h*b
+height = float(input("Enter the height :"))
+base = float(input("Enter the base :"))
+AOT = (1/5)*height*base
+print("The Are of Triangle is : ", AOT)

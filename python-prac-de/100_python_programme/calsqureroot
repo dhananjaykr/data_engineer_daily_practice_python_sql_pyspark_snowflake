@@ -1,0 +1,4 @@
+import math
+num = float(input("Enter any Number :"))
+sr = math.sqrt(num)
+print("The given number squre root is : ",sr)
